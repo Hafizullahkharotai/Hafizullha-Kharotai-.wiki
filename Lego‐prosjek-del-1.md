@@ -1,15 +1,33 @@
-## Del 1 – Grunnleggende programmering av LEGO-robot
+# Del 1 – Grunnleggende programmering av LEGO-robot
 
-**Oppgavebeskrivelse**
+## Prosjektbeskrivelse
 
-Målet med oppgaven var å bygge en LEGO-robot med to motorer og programmere den ved hjelp av Python. Roboten skulle vise teksten «Hello World» ved oppstart, kjøre i et rektangulært mønster og avslutte programmet.
+Formålet med prosjektet var å utvikle og programmere en LEGO SPIKE-robot ved hjelp av Python. Roboten skulle utføre et forhåndsdefinert bevegelsesmønster og vise tekst på skjermen.
 
-**Gjennomføring**
+Prosjektet ga praktisk erfaring med grunnleggende programmeringsprinsipper, motorstyring og samspillet mellom programvare og robotens fysiske bevegelser.
 
-Vi brukte dokumentasjonen i LEGO SPIKE-appen for å lære hvordan roboten kunne programmeres. Deretter skrev vi Python-kode for å styre motorene på port A og C. Vi brukte en løkke for å få roboten til å kjøre i et rektangulært mønster.
+## Gjennomføring
 
-**Resultat og læringsutbytte**
+Arbeidet startet med å undersøke dokumentasjonen i LEGO SPIKE-appen for å forstå hvordan robotens motorer kunne styres gjennom programmering.
 
-Roboten viste «Hello World» ved oppstart og kjørte i et rektangulært mønster. Til slutt viste den teksten «Have a nice day» på skjermen. Programmet ble testet og godkjent av faglæreren.
+Deretter ble det utviklet Python-kode for å kontrollere motorene tilkoblet port A og C. Ved hjelp av løkker ble roboten programmert til å bevege seg i et rektangulært mønster.
 
-Gjennom oppgaven fikk vi praktisk erfaring med Python-programmering, motorstyring, løkker og testing av programkode.
+Programmet ble også utviklet til å vise tekst ved oppstart og avslutning.
+
+## Resultater
+
+Roboten utførte det planlagte bevegelsesmønsteret og viste meldingene «Hello World» ved oppstart og «Have a nice day» ved avslutning.
+
+Programmet ble testet og godkjent av faglæreren.
+
+## Faglig læringsutbytte
+
+Gjennom prosjektet fikk jeg praktisk erfaring med:
+
+- Grunnleggende programmering i Python.
+- Bruk av løkker for å styre gjentatte handlinger.
+- Programmering og kontroll av motorer.
+- Testing og kontroll av programfunksjonalitet.
+- Sammenhengen mellom programkode og fysiske bevegelser i robotsystemer.
+
+Prosjektet bidro til å utvikle min forståelse av hvordan programmering kan brukes til å kontrollere teknologiske systemer i praksis.
