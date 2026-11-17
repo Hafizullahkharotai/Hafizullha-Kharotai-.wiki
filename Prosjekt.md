@@ -1,24 +1,71 @@
-# LEGO-prosjekt – Teambasert samhandling
-I løpet av mitt første semester har jeg arbeidet med ulike prosjekter og oppgaver som har gitt meg praktisk erfaring.
-Gjennom LEGO-prosjektet har jeg fått erfaring med samarbeid, programmering og problemløsning. Prosjektet har lært meg hvor viktig det er med god kommunikasjon, tydelig ansvarsfordeling og samarbeid for å nå et felles mål.
-# Prosessdokumentasjon: 
-I LEGO-prosjektet startet vi med å planlegge hvordan roboten skulle bygges og programmeres. Vi fordelte arbeidsoppgavene mellom gruppemedlemmene og samarbeidet om å utvikle løsningen. Underveis møtte vi utfordringer med programmeringen og robotens bevegelser. Gjennom testing, diskusjon og samarbeid forsøkte vi å forbedre robotens funksjoner.
+# Studieprosjekter og faglig utvikling
 
-# Refleksjon over læringsutbytte – LEGO-prosjektet:
-Gjennom LEGO-prosjektet har jeg fått bedre forståelse for hvor viktig samarbeid og kommunikasjon er i et prosjekt. Jeg har også lært at det er nødvendig å teste løsninger og gjøre forbedringer når noe ikke fungerer som forventet.
-Dette er erfaringer jeg kan bruke i arbeidslivet, spesielt innen IT og teknologi, der man ofte samarbeider med andre for å utvikle og vedlikeholde tekniske løsninger.
+Denne siden presenterer et utvalg av prosjekter og faglige aktiviteter fra dataingeniørstudiet ved NTNU i Gjøvik. Arbeidet omfatter programmering, robotteknologi, samarbeid, dokumentasjon og praktisk problemløsning.
 
-# Mitt personlige bidrag
-I LEGO-prosjektet var jeg en del av en gruppe med fire deltakere. Før vi startet arbeidet, leste jeg oppgaveteksten for å få en bedre forståelse av prosjektets mål og krav. Deretter deltok jeg aktivt i gruppediskusjonene, der vi gikk gjennom oppgaven, delte våre tanker og planla hvordan vi skulle gjennomføre prosjektet.
-Jeg bidro til å skape en felles forståelse av oppgaven gjennom samarbeid og kommunikasjon med de andre gruppemedlemmene. Dette ga meg verdifull erfaring med planlegging, samarbeid og hvordan man arbeider mot et felles mål.
-I tillegg til å delta i planleggingen og diskusjonene bidro jeg til det praktiske arbeidet med LEGO-prosjektet. Jeg samarbeidet med de andre gruppemedlemmene om å finne løsninger på utfordringer som oppstod underveis.
-Gjennom arbeidet fikk jeg erfaring med hvordan ulike oppgaver i et prosjekt henger sammen, og hvor viktig det er at alle gruppemedlemmene bidrar til å oppnå et felles resultat.
+## 1. LEGO-prosjekt – Teambasert samhandling
 
-# Programmering 1 – Java
-I Programmering 1 arbeider jeg med en mappeoppgave der målet er å utvikle et program ved hjelp av Java. Gjennom dette arbeidet lærer jeg å strukturere kode, bruke programmeringsprinsipper og utvikle løsninger på praktiske problemstillinger. Jeg får også erfaring med å dokumentere arbeidet gjennom en faglig rapport.
-# Refleksjon over læringsutbytte – Programmering 1.
-Gjennom arbeidet med Java har jeg fått bedre forståelse for hvordan et program kan bygges opp ved hjelp av klasser og metoder. Jeg har også erfart hvor viktig det er å teste koden for å oppdage feil. Denne kunnskapen vil være nyttig når jeg senere skal utvikle større programmer.
+### Prosjektbeskrivelse
 
-# Datastrukturer og dataforståelse
-Gjennom innleveringsoppgaver har jeg fått bedre forståelse for hvordan data kan organiseres og struktureres. Dette har gitt meg et grunnlag for videre læring innen programmering og systemutvikling.
+Prosjektet omhandlet utvikling og programmering av en LEGO-robot gjennom teambasert samarbeid. Formålet var å kombinere teknisk problemløsning med planlegging, kommunikasjon og felles utviklingsarbeid.
 
+Prosjektet ga praktisk erfaring med hvordan tekniske løsninger utvikles i grupper, og hvordan tydelig ansvarsfordeling og systematisk samarbeid kan bidra til å oppnå felles mål.
+
+### Arbeidsprosess og gjennomføring
+
+Arbeidet startet med gjennomgang av prosjektets krav og planlegging av robotens konstruksjon og programmering.
+
+Gruppemedlemmene fordelte arbeidsoppgaver og samarbeidet om utviklingen av løsningen. Underveis oppstod utfordringer knyttet til programmering og robotens bevegelser.
+
+Gjennom praktisk testing, faglige diskusjoner og evaluering av ulike løsninger arbeidet gruppen med å forbedre robotens funksjonalitet.
+
+### Mitt personlige bidrag
+
+Jeg deltok i en prosjektgruppe bestående av fire studenter. Mitt arbeid omfattet gjennomgang av oppgavekrav, deltakelse i planlegging, gruppediskusjoner og praktisk utviklingsarbeid.
+
+Jeg bidro til å etablere en felles forståelse av prosjektets mål og deltok aktivt i samarbeidet om å finne løsninger på utfordringer som oppstod underveis.
+
+Arbeidet ga meg erfaring med prosjektorganisering, kommunikasjon og samarbeid i tekniske utviklingsprosesser.
+
+### Faglig læringsutbytte
+
+Prosjektet bidro til økt forståelse av betydningen av testing, kommunikasjon og kontinuerlig forbedring i teknisk utviklingsarbeid.
+
+Jeg fikk også erfaring med hvordan ulike arbeidsoppgaver påvirker hverandre, og hvordan samarbeid er nødvendig for å utvikle og ferdigstille en felles teknisk løsning.
+
+## 2. Programmering 1 – Java
+
+### Prosjektbeskrivelse
+
+I emnet Programmering 1 arbeider jeg med en mappeoppgave som innebærer utvikling av en applikasjon i Java.
+
+Arbeidet gir praktisk erfaring med objektorientert programmering, strukturering av programkode og utvikling av løsninger basert på definerte krav.
+
+### Teknisk kompetanse og arbeidsmetoder
+
+Gjennom prosjektarbeidet utvikler jeg kompetanse innen klasse- og metodedesign, organisering av programkode og testing.
+
+Dokumentasjon og vurdering av ulike programmeringsløsninger inngår også som en del av arbeidsprosessen.
+
+### Faglig læringsutbytte
+
+Arbeidet har gitt meg bedre forståelse av hvordan Java-programmer kan organiseres ved hjelp av klasser og metoder.
+
+Jeg har også fått erfaring med betydningen av testing for å oppdage feil og forbedre programmets kvalitet.
+
+Disse ferdighetene danner et viktig grunnlag for videre arbeid med objektorientert programvareutvikling.
+
+## 3. Datastrukturer og dataforståelse
+
+Gjennom programmeringsoppgaver og praktiske innleveringer har jeg arbeidet med grunnleggende prinsipper for organisering og strukturering av data.
+
+Dette har bidratt til å utvikle min forståelse av hvordan data representeres og håndteres i programmer.
+
+Kunnskapen gir et grunnlag for videre fordypning innen programmering, algoritmer og systemutvikling.
+
+## 4. Samlet faglig utvikling
+
+Prosjektene har gitt meg erfaring med både tekniske og samarbeidsorienterte sider ved programvareutvikling.
+
+Gjennom arbeidet har jeg utviklet ferdigheter innen programmering, testing, dokumentasjon, problemløsning og samarbeid.
+
+Videre ønsker jeg å styrke kompetansen min innen objektorientert programmering, programvareutvikling og cybersikkerhet.
